@@ -16,7 +16,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 .mtk-gallery__topbar-inner{inline-size:100%;max-inline-size:1200px;margin:0 auto;display:flex;align-items:flex-start;justify-content:space-between;gap:24px}
 
 
-.mtk-gallery__header-description{display:none!important}
+.mtk-gallery__header-description{margin:16px 0 0;padding-top:0;color:#1f2937;font-size:.92rem;line-height:1.6;max-width:880px;opacity:1;display:block}
 .mtk-gallery__topbar[data-scrolled="true"] .mtk-gallery__header-description{display:none!important}
 .mtk-gallery__manage,.mtk-gallery__primary{border:0;background:#1a73e8;color:#fff;padding:12px 18px;border-radius:999px;cursor:pointer;font-weight:800;box-shadow:0 2px 8px rgba(26,115,232,.24);white-space:nowrap}
 .mtk-gallery__manage:hover,.mtk-gallery__primary:hover{background:#1558b0}
@@ -617,6 +617,7 @@ this.root.innerHTML=`<section class="mtk-gallery__shell" aria-label="Artwork gal
 <img class="mtk-gallery__logo" src="./img/madam-mina-logo.png" alt="Madam Mina Artwork logo" style="background:transparent">
 
 
+<p class="mtk-gallery__header-description">${this.escape(this.config.store.headerDescription||"")}</p>
 </div>
 <button class="mtk-gallery__manage" type="button" data-action="open-admin">Manage Artwork</button>
 </div>

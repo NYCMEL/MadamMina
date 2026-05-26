@@ -165,9 +165,25 @@ margin-top:25px!important;
 }
 
 
+
+
+
 @media(max-width:760px){
 .mtk-gallery__header-description{
-display:none!important;
+display:block!important;
+opacity:0!important;
+max-height:0!important;
+overflow:hidden!important;
+margin:0!important;
+padding:0!important;
+transform:translateY(-8px)!important;
+transition:
+opacity .45s ease,
+max-height .45s ease,
+transform .45s ease,
+margin .45s ease,
+padding .45s ease!important;
+pointer-events:none!important;
 }
 }
 
